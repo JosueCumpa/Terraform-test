@@ -1,0 +1,61 @@
+####################################
+# TERRAFORM CORE FILES
+####################################
+
+# Directorio interno de terraform
+.terraform/
+**/.terraform/*
+
+# Estados (NUNCA se suben)
+*.tfstate
+*.tfstate.backup
+
+####################################
+# VARIABLES SENSIBLES
+####################################
+
+# Archivos de variables con secretos
+*.tfvars
+*.tfvars.json
+
+####################################
+# PLANES BINARIOS
+####################################
+
+*.tfplan
+
+####################################
+# CACHÉS Y LOGS
+####################################
+
+crash.log
+crash.*.log
+
+####################################
+# CLAVES SSH (CRÍTICO)
+####################################
+
+*.pem
+*.key
+*.key.pub
+
+####################################
+# BACKUPS AUTOMÁTICOS
+####################################
+
+*.backup
+*.bak
+
+####################################
+# ARCHIVOS DEL SISTEMA
+####################################
+
+.DS_Store
+Thumbs.db
+
+####################################
+# IDEs
+####################################
+
+.vscode/
+.idea/
